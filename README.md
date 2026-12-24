@@ -79,7 +79,9 @@ I'm **NIXLEK** — an independent developer building software, web experiences, 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-NixlekRaven-181717?style=flat-square&logo=github)](https://github.com/NixlekRaven)
-[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/DFye9YuCHX)
+[![Discord Server](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/DFye9YuCHX)
+
+[![NIXLEK Discord Presence](https://lanyard.cnrad.dev/api/1188833804857655357)](https://discord.com/users/1188833804857655357)
 
 <sub>BUILT FOR PERFORMANCE. DESIGNED TO BE DIFFERENT.</sub> · <sub>© NIXLEK</sub>
 
