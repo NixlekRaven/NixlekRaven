@@ -74,6 +74,7 @@ I'm **NIXLEK** — an independent developer building software, web experiences, 
 **FRAMEWORKS & TOOLS**
 
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Tauri 2.0](https://img.shields.io/badge/Tauri_2.0-FFC131?style=flat-square&logo=tauri&logoColor=000)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
