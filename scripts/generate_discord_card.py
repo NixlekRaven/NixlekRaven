@@ -89,7 +89,7 @@ def main():
 
     draw.text((218, 43), "LIVE DISCORD PRESENCE", font=font(17, True), fill=(202, 174, 255, 255))
     draw.text((216, 75), shorten(username, 28), font=font(43, True), fill=(255, 255, 255, 255))
-    draw.rounded_rectangle((218, 139, 430, 181), radius=20, fill=(18, 17, 27, 205), outline=(status_colors.get(status),), width=1)
+    draw.rounded_rectangle((218, 139, 430, 181), radius=20, fill=(18, 17, 27, 205), outline=status_colors.get(status, status_colors['offline']), width=1)
     draw.ellipse((234, 152, 250, 168), fill=status_colors.get(status, status_colors["offline"]))
     draw.text((262, 149), status_labels.get(status, status.upper()), font=font(17, True), fill=(255, 255, 255, 255))
 
