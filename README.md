@@ -33,6 +33,8 @@ I'm **NIXLEK** — an independent developer building software, web experiences, 
 ### GITHUB OVERVIEW
 <div align="center">
 
+[![Public Repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FNixlekRaven&query=public_repos&label=PUBLIC%20REPOSITORIES&color=7c3aed&style=flat-square)](https://github.com/NixlekRaven?tab=repositories)
+
 <img src="./metrics.classic.svg" alt="NIXLEK GitHub overview" width="62%" />
 
 ### CONTRIBUTION CALENDAR
