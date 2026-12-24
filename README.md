@@ -13,6 +13,12 @@
 ### ABOUT
 I'm **NIXLEK** — an independent developer building software, web experiences, and digital products. I enjoy turning ambitious ideas into practical tools with distinctive interfaces.
 
+<div align="center">
+
+<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeHQ0N2FlajFkanVpc3g3eHcxdnlrbHRkMXE1YmthaWN2N2E1ZDFnMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/DGFdPUXvy1rtQWRDbY/giphy.gif" alt="NIXLEK animated GIF" width="420" />
+
+</div>
+
 ### FEATURED PROJECT
 <div align="center">
 
