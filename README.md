@@ -3,81 +3,93 @@
 <div align="center">
 
 # NIXLEK
+<sub><b>BUILT BEYOND THE ORDINARY.</b></sub>
 
-### BUILT BEYOND THE ORDINARY.
+<sub>Nothing Is Impossible! 😇</sub>
 
-**Nothing Is Impossible!** 😇
-
-[![Profile Views](https://komarev.com/ghpvc/?username=NixlekRaven&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS)](https://github.com/NixlekRaven)
+[![Profile Views](https://komarev.com/ghpvc/?username=NixlekRaven&style=flat-square&color=7c3aed&label=PROFILE+VIEWS)](https://github.com/NixlekRaven)
 
 </div>
 
 ---
 
-## <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" />
-
 ### ABOUT
 
-I'm **NIXLEK** — building projects, exploring technology, and turning ideas into practical software.
+I'm **NIXLEK** — an independent developer building software, web experiences, and digital products. I enjoy turning ambitious ideas into practical tools with distinctive interfaces.
 
-- Focused on building and improving personal software projects.
-- Interested in PC technology, applications, and web development.
-- Always learning, experimenting, and creating.
+### FEATURED PROJECT
 
-### FEATURED PROJECTS
+<div align="center">
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/NixlekRaven/MovieBox-Nixlek-Official">🎬 MovieBox-Nixlek</a></h3>
-      A terminal-based media discovery and download application.
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/NixlekRaven/NIXHUB">🌐 NIXHUB</a></h3>
-      A web-based media discovery project.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/NixlekRaven/NixON">🖥️ NixON</a></h3>
-      A Windows live PC performance monitoring project.
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/NixlekRaven/NIXLEK">⚡ NIXLEK</a></h3>
-      My personal development and project space.
-    </td>
-  </tr>
-</table>
+**[🎬 MovieBox-Nixlek-Official](https://github.com/NixlekRaven/MovieBox-Nixlek-Official)**
+
+<sub>A cross-platform terminal media companion — discover movies, series, anime, and live TV, then manage downloads and playback from one focused interface.</sub>
+
+</div>
+
+---
 
 ### GITHUB OVERVIEW
 
 <div align="center">
 
-<img src="./metrics.classic.svg" alt="NIXLEK GitHub overview" width="100%" />
+<img src="./metrics.classic.svg" alt="NIXLEK GitHub overview" width="78%" />
 
 ### CONTRIBUTION CALENDAR
 
-<img src="./metrics.plugin.isocalendar.fullyear.svg" alt="NIXLEK contribution calendar" width="100%" />
-
-### MOST USED LANGUAGES
-
-<img src="./metrics.plugin.languages.svg" alt="NIXLEK most used languages" width="100%" />
-
-### RECENTLY STARRED
-
-<img src="./metrics.plugin.stars.svg" alt="Recently starred repositories" width="100%" />
+<img src="./metrics.plugin.isocalendar.fullyear.svg" alt="NIXLEK contribution calendar" width="78%" />
 
 </div>
 
 ---
 
+### LANGUAGES & TECHNOLOGIES
+
+<sub>Language and technology set listed in the <a href="https://github.com/NixlekRaven/NIXLEK">NIXLEK repository</a>.</sub>
+
 <div align="center">
+
+**PROJECT LANGUAGES**
+
+![C Sharp](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111)
+![JSX](https://img.shields.io/badge/JSX-61DAFB?style=flat-square&logo=react&logoColor=111)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+
+**ADDITIONAL LANGUAGES**
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=111)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Assembly](https://img.shields.io/badge/Assembly-6E4C13?style=flat-square)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
+
+**FRAMEWORKS & TOOLS**
+
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
+
+</div>
+
+---
 
 ### CONNECT
 
-[![GitHub](https://img.shields.io/badge/GitHub-NixlekRaven-181717?style=for-the-badge&logo=github)](https://github.com/NixlekRaven)
+<div align="center">
 
-**BUILT FOR PERFORMANCE. DESIGNED TO BE DIFFERENT.**
+[![GitHub](https://img.shields.io/badge/GitHub-NixlekRaven-181717?style=flat-square&logo=github)](https://github.com/NixlekRaven)
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/DFye9YuCHX)
+
+<sub>BUILT FOR PERFORMANCE. DESIGNED TO BE DIFFERENT.</sub>
 
 <sub>© NIXLEK · Keep building.</sub>
 
