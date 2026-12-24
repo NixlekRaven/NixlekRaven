@@ -1,0 +1,67 @@
+# GitHub profile metrics powered by lowlighter/metrics
+name: Update profile metrics
+
+on:
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: ["main"]
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Generate profile overview
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          user: NixlekRaven
+          template: classic
+          filename: metrics.classic.svg
+          base: header, activity, community, repositories, metadata
+          config_timezone: Asia/Dhaka
+          plugin_traffic: yes
+          plugin_gists: yes
+          plugin_lines: yes
+          plugin_lines_history_limit: 3
+          plugin_lines_repositories_limit: 10
+          plugin_lines_sections: base, repositories
+
+      - name: Generate full-year contribution calendar
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          user: NixlekRaven
+          filename: metrics.plugin.isocalendar.fullyear.svg
+          base: ""
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+
+      - name: Generate language statistics
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          user: NixlekRaven
+          filename: metrics.plugin.languages.svg
+          base: ""
+          plugin_languages: yes
+          plugin_languages_limit: 12
+          plugin_languages_threshold: 0%
+          plugin_languages_colors: github
+          plugin_languages_sections: most-used
+          plugin_languages_details: bytes-size, percentage, lines
+          plugin_languages_analysis_timeout: 15
+          plugin_languages_analysis_timeout_repositories: 7.5
+
+      - name: Generate recently starred repositories
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          user: NixlekRaven
+          filename: metrics.plugin.stars.svg
+          base: ""
+          plugin_stars: yes
+          plugin_stars_limit: 3
