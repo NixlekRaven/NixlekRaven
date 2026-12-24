@@ -21,7 +21,7 @@ jobs:
           user: NixlekRaven
           template: classic
           filename: metrics.classic.svg
-          base: header, repositories
+          base: header
           config_timezone: Asia/Dhaka
           config_display: regular
 
