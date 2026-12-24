@@ -1,11 +1,8 @@
 <!-- NIXLEK PROFILE README -->
-
 <div align="center">
 
 # NIXLEK
-<sub><b>BUILT BEYOND THE ORDINARY.</b></sub>
-
-<sub>Nothing Is Impossible! 😇</sub>
+<sub><b>BUILT BEYOND THE ORDINARY.</b> · Nothing Is Impossible! 😇</sub>
 
 [![Profile Views](https://komarev.com/ghpvc/?username=NixlekRaven&style=flat-square&color=7c3aed&label=PROFILE+VIEWS)](https://github.com/NixlekRaven)
 
@@ -14,38 +11,34 @@
 ---
 
 ### ABOUT
-
 I'm **NIXLEK** — an independent developer building software, web experiences, and digital products. I enjoy turning ambitious ideas into practical tools with distinctive interfaces.
 
 ### FEATURED PROJECT
-
 <div align="center">
 
 **[🎬 MovieBox-Nixlek-Official](https://github.com/NixlekRaven/MovieBox-Nixlek-Official)**
 
-<sub>A cross-platform terminal media companion — discover movies, series, anime, and live TV, then manage downloads and playback from one focused interface.</sub>
+<sub>A cross-platform terminal media companion for discovering movies, series, anime, and live TV — with streamlined downloads and external-player playback.</sub>
 
 </div>
 
 ---
 
 ### GITHUB OVERVIEW
-
 <div align="center">
 
-<img src="./metrics.classic.svg" alt="NIXLEK GitHub overview" width="78%" />
+<img src="./metrics.classic.svg" alt="NIXLEK GitHub overview" width="62%" />
 
 ### CONTRIBUTION CALENDAR
 
-<img src="./metrics.plugin.isocalendar.fullyear.svg" alt="NIXLEK contribution calendar" width="78%" />
+<img src="./metrics.plugin.isocalendar.fullyear.svg" alt="NIXLEK contribution calendar" width="62%" />
 
 </div>
 
 ---
 
 ### LANGUAGES & TECHNOLOGIES
-
-<sub>Language and technology set listed in the <a href="https://github.com/NixlekRaven/NIXLEK">NIXLEK repository</a>.</sub>
+<sub>Technology set listed in the <a href="https://github.com/NixlekRaven/NIXLEK">NIXLEK repository</a>.</sub>
 
 <div align="center">
 
@@ -83,14 +76,11 @@ I'm **NIXLEK** — an independent developer building software, web experiences, 
 ---
 
 ### CONNECT
-
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-NixlekRaven-181717?style=flat-square&logo=github)](https://github.com/NixlekRaven)
 [![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/DFye9YuCHX)
 
-<sub>BUILT FOR PERFORMANCE. DESIGNED TO BE DIFFERENT.</sub>
-
-<sub>© NIXLEK · Keep building.</sub>
+<sub>BUILT FOR PERFORMANCE. DESIGNED TO BE DIFFERENT.</sub> · <sub>© NIXLEK</sub>
 
 </div>
