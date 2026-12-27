@@ -4,7 +4,7 @@
 # NIXLEK
 <sub><b>BUILT BEYOND THE ORDINARY.</b> · Nothing Is Impossible! 😇</sub>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=NixlekRaven&style=flat-square&color=7c3aed&label=PROFILE+VIEWS)](https://github.com/NixlekRaven)
+[![Profile Views](https://komarev.com/ghpvc/?username=NixlekRaven&style=flat-square&color=7c3aed&label=PROFILE+VIEWS&base=6360)](https://github.com/NixlekRaven)
 
 </div>
 
