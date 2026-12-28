@@ -37,6 +37,15 @@ I'm **NIXLEK** — an independent developer building software, web experiences, 
 
 <img src="./metrics.classic.svg" alt="NIXLEK GitHub overview" width="62%" />
 
+### CONTRIBUTIONS
+
+<div align="center">
+
+[![All-Time Contributions](https://github-stats-extended.vercel.app/api?username=NixlekRaven&alltime=true&show=contributions&theme=transparent&hide_border=true)](https://github.com/NixlekRaven)
+[![2026 Contributions](https://ghstats.dev/api/mini?username=NixlekRaven&metric=contributions&label=2026%20CONTRIBUTIONS&style=flat-square&color=7c3aed)](https://github.com/NixlekRaven)
+
+</div>
+
 ### CONTRIBUTION CALENDAR
 
 <img src="./metrics.plugin.isocalendar.fullyear.svg" alt="NIXLEK contribution calendar" width="62%" />
