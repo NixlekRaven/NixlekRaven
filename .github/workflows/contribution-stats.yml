@@ -96,7 +96,7 @@ jobs:
 
       - name: Commit updated image
         run: |
-          if git diff --quiet -- assets/contributions-past-year.svg; then
+          if [ -f assets/contributions-past-year.svg ] && git diff --quiet -- assets/contributions-past-year.svg; then
             echo "Contribution image is already up to date."
             exit 0
           fi
