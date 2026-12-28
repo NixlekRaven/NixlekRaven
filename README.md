@@ -41,8 +41,8 @@ I'm **NIXLEK** — an independent developer building software, web experiences, 
 
 <div align="center">
 
-[![All-Time Contributions](https://github-stats-extended.vercel.app/api?username=NixlekRaven&alltime=true&show=contributions&theme=transparent&hide_border=true)](https://github.com/NixlekRaven)
-[![Past Year Contributions](https://ghstats.dev/api/mini?username=NixlekRaven&metric=contributions&label=PAST%20YEAR%20CONTRIBUTIONS&style=flat-square&color=7c3aed)](https://github.com/NixlekRaven)
+[![All-Time Contributions](https://github-stats-extended.vercel.app/api?username=NixlekRaven&show=contributions&theme=transparent&hide_border=true)](https://github.com/NixlekRaven)
+<img src="./assets/contributions-past-year.svg" alt="Past 365 days GitHub contributions" width="340" />
 
 </div>
 
