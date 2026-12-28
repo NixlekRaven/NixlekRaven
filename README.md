@@ -46,7 +46,7 @@ I'm **NIXLEK** — an independent developer building software, web experiences, 
 ---
 
 ### LANGUAGES & TECHNOLOGIES
-<sub>Technology set listed in the <a href="https://github.com/NixlekRaven/NIXLEK">NIXLEK repository</a>.</sub>
+<sub>Languages, frameworks, platforms, and tools used across my projects.</sub>
 
 <div align="center">
 
@@ -79,6 +79,13 @@ I'm **NIXLEK** — an independent developer building software, web experiences, 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
+
+**RUST APPLICATION FRAMEWORKS & RUNTIMES**
+
+![Rust 1.90.0](https://img.shields.io/badge/Rust-1.90.0-orange?style=flat-square&logo=rust&logoColor=white)
+![Ratatui](https://img.shields.io/badge/Ratatui-TUI_Framework-7E57C2?style=flat-square&logo=rust&logoColor=white)
+![Tokio](https://img.shields.io/badge/Tokio-Async_Runtime-000000?style=flat-square&logo=rust&logoColor=white)
+![Crossterm](https://img.shields.io/badge/Crossterm-Terminal_Backend-2E8B57?style=flat-square&logo=rust&logoColor=white)
 
 </div>
 
